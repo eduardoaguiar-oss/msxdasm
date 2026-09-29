@@ -1,0 +1,11 @@
+MSXDasm v3.0.1
+	* Fixed compilation on MacOS. By Pax-nl.
+
+MSXDasm v3.0
+	* Add new class `cartridge`
+	* Add new class `symbol_table`
+	* Add new class `disassembler`.
+	* Add new class `navigator`.
+	* Move cartridge class to files cartridge.hpp and cartridge.cpp
+	* Improve generating opcode text code
+	* Generate .asm, .lst, and .def output files
