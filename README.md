@@ -1,7 +1,12 @@
-
+---
+title: MSXDasm
+description: "Open-source disassembler for MSX ((Z80) binaries, written in C++"
+version: "3.0"
 ---
 
 # MSXDasm
+
+**Copyright (C) 1999–2026 Eduardo Aguiar**
 
 [![License](https://img.shields.io/badge/license-GPL%20v2-blue.svg)](LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/eduardoaguiar-oss/msxdasm)](https://github.com/eduardoaguiar-oss/msxdasm/issues)
@@ -146,7 +151,7 @@ If you find **MSXDasm** useful and would like to support its development, consid
 ### Donation Addresses
 - **Bitcoin (BTC)**: `bc1qa92rvaru86hr5lup2a6ewqqgnran3p2qf3djah`
 - **Litecoin (LTC)**: `LhiBHWgrqysZsoZfiuc3tUyzFRWwmDZipo`
-- **Monero (XMR)**: `42DmNUJ3yQ7bByCgkcyx8nVScC7HrJd83DxUYWPqNo7oQaq8Tnu3BqAQ57J7tRGFkW7wYjzukphLLA5gJXaF9paGJ5X17LD`
+- **Monero (XMR)**: `46J7sEedDzqDvbrqzpb8suJgEbiK6RMtKHU7THuuN7FAciSN84npSqdFL5JSRFmsqrDaP9tZmYaTTBXEKU37XvLFGH2mkyi`
 
 Thank you for your support! Every contribution makes a difference.
 
